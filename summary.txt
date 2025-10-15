@@ -1,0 +1,9 @@
+Agile velocity and its process within project workflow is based heavily upon different work environments,
+and how well a group can plan accordingly for releases in those said environments,
+upon a specified schedule by project sponsor. 
+
+Each iteration must apply to the schedule, a team's velocity of work, and forecast how long each iteration may take, 
+including the grand scheme of the project. 
+
+This can be done through burndown charts and other rough estimates based on user stories.
+
